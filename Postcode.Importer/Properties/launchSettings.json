@@ -1,0 +1,12 @@
+{
+  "profiles": {
+    "Postcode.Importer": {
+      "commandName": "Project",
+      "commandLineArgs": "--api \"https://localhost:7089\" --batch-size 20"
+    },
+    "Container (Dockerfile)": {
+      "commandName": "Docker",
+      "commandLineArgs": "--api \"https://localhost:7089\""
+    }
+  }
+}

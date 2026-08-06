@@ -1,0 +1,6 @@
+@Postcode.Api_HostAddress = http://localhost:5073
+
+GET {{Postcode.Api_HostAddress}}/weatherforecast/
+Accept: application/json
+
+###
